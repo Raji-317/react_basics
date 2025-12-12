@@ -1,0 +1,18 @@
+import { useState } from 'react'
+import './App.css'
+import ColorBox from './ColorBox'
+function App() {
+  const [color, setColor] = useState('#ff0000')
+
+  return (
+    <>
+      <h1>Simple Color Picker</h1>
+      <input type='color' value={color} onChange={(e)=>setColor(e.target.value)}
+      
+      ></input>
+      <ColorBox color={color}/>
+    </>
+  )
+}
+
+export default App;
